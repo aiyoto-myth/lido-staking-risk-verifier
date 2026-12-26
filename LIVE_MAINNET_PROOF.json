@@ -1,0 +1,328 @@
+{
+  "proof_type": "live_ethereum_mainnet_zero_mock_verification",
+  "generated_at_utc": "2026-12-26T13:52:21.394820+00:00",
+  "runtime": {
+    "python_version": "3.12.3",
+    "external_dependencies": [],
+    "zero_mock_ast_audit": "PASSED",
+    "read_only_boundary_audit": "PASSED"
+  },
+  "test_suite_receipt": {
+    "command": "python3 -m unittest discover -s tests -v",
+    "total_tests": 20,
+    "passed": 20,
+    "failures": 0,
+    "errors": 0,
+    "pass_rate_pct": 100.0,
+    "duration_seconds": 2.354,
+    "test_cases": [
+      "test_live_mainnet.TestLiveEthereumMainnet.test_all_live_protocol_invariants_pass",
+      "test_live_mainnet.TestLiveEthereumMainnet.test_cli_subprocesses_all_output_formats",
+      "test_live_mainnet.TestLiveEthereumMainnet.test_lido_v3_stvaults_vaulthub_live",
+      "test_live_mainnet.TestLiveEthereumMainnet.test_live_dual_rpc_pinned_block_agreement",
+      "test_live_mainnet.TestLiveEthereumMainnet.test_live_onchain_archive_implied_apr",
+      "test_live_mainnet.TestLiveEthereumMainnet.test_live_rpc_failover_from_dead_primary",
+      "test_live_mainnet.TestLiveEthereumMainnet.test_mainnet_block_and_multicall_transport",
+      "test_live_mainnet.TestLiveEthereumMainnet.test_staking_router_live_modules",
+      "test_live_mainnet.TestLiveEthereumMainnet.test_steth_and_wsteth_live_economics",
+      "test_live_mainnet.TestLiveEthereumMainnet.test_withdrawal_queue_live_state",
+      "test_live_mainnet.TestSecurityAndZeroMockAudit.test_ast_zero_mock_and_zero_external_deps",
+      "test_live_mainnet.TestSecurityAndZeroMockAudit.test_read_only_boundary_no_signing_or_tx_methods",
+      "test_unit.TestAbiAndKeccak.test_abi_encoders_and_decoders",
+      "test_unit.TestAbiAndKeccak.test_keccak256_known_ethereum_vectors",
+      "test_unit.TestAbiAndKeccak.test_multicall3_encode_and_decode",
+      "test_unit.TestTelemetryMathAndAlerts.test_alert_engine_severities_and_exit_codes",
+      "test_unit.TestTelemetryMathAndAlerts.test_dual_rpc_comparison_discloses_both_values_on_mismatch",
+      "test_unit.TestTelemetryMathAndAlerts.test_formatters_output_valid_payloads",
+      "test_unit.TestTelemetryMathAndAlerts.test_implied_apr_calculation",
+      "test_unit.TestTelemetryMathAndAlerts.test_invariants_nominal_and_fault_detection"
+    ]
+  },
+  "live_mainnet_snapshot": {
+    "schema_version": "1.0.0",
+    "tool": "lido-staking-risk-verifier",
+    "chain": "ethereum-mainnet",
+    "chain_id": 1,
+    "block_number": 26714940,
+    "block_timestamp": 1798293131,
+    "block_timestamp_utc": "2026-12-26T13:52:11+00:00",
+    "block_hash": "0x3a215f30f74b025e38a385adf13ad9866a24c5ffb1abe20e00714a4e65d99345",
+    "observed_at_utc": "2026-12-26T13:52:21.394757+00:00",
+    "primary_rpc": "https://ethereum-rpc.publicnode.com",
+    "transport_mode": "multicall3",
+    "steth": {
+      "address": "0xae7ab96520DE3A18E5e111B5EaAb095312D7fE84",
+      "total_pooled_ether_wei": "9613266861053000271350035",
+      "total_pooled_ether_eth": 9613266.861053,
+      "total_shares_wei": "7671842469823174006738485",
+      "total_shares": 7671842.469823,
+      "total_supply_wei": "9613266861053000271350035",
+      "total_supply_eth": 9613266.861053,
+      "buffered_ether_wei": "15791006778005720727",
+      "buffered_ether_eth": 15.791007,
+      "pooled_eth_per_1e18_shares_wei": "1253058427472452203",
+      "is_staking_paused": false,
+      "is_stopped": false,
+      "is_stake_limit_set": true,
+      "current_stake_limit_eth": 150000.0,
+      "max_stake_limit_eth": 150000.0
+    },
+    "wsteth": {
+      "address": "0x7f39C581F595B53c5cb19bD0b3f8dA6c935E2Ca0",
+      "steth_per_token_wei": "1253058427472452203",
+      "steth_per_token": 1.2530584275,
+      "tokens_per_steth_wei": "798047383965249654",
+      "tokens_per_steth": 0.798047384,
+      "total_supply_wei": "3782839971892443541350448",
+      "total_supply": 3782839.971892,
+      "wrapped_share_of_steth_pct": 49.3081
+    },
+    "implied_apr": {
+      "method": "onchain_archive_wsteth_exchange_rate",
+      "window_24h": {
+        "window": "24h",
+        "verified": true,
+        "lookback_blocks": 7200,
+        "lookback_block": 26707740,
+        "lookback_timestamp": 1798206107,
+        "elapsed_seconds": 87024,
+        "prev_steth_per_token_wei": "1252980466796681989",
+        "prev_steth_per_token": 1.2529804668,
+        "apr_pct": 2.254752,
+        "rpc_endpoint": "https://eth.drpc.org"
+      },
+      "window_7d": {
+        "window": "7d",
+        "verified": true,
+        "lookback_blocks": 50400,
+        "lookback_block": 26664540,
+        "lookback_timestamp": 1797684887,
+        "elapsed_seconds": 608244,
+        "prev_steth_per_token_wei": "1252508602372775659",
+        "prev_steth_per_token": 1.2525086024,
+        "apr_pct": 2.276002,
+        "rpc_endpoint": "https://eth.drpc.org"
+      }
+    },
+    "withdrawal_queue": {
+      "address": "0x889edC2eDab5f40e902b864aD4d7AdE8E412F9B1",
+      "is_bunker_mode_active": false,
+      "bunker_mode_since_timestamp": null,
+      "is_paused": false,
+      "unfinalized_steth_wei": "274172527730823684528034",
+      "unfinalized_steth_eth": 274172.527731,
+      "unfinalized_pct_of_tvl": 2.852,
+      "unfinalized_request_number": 1099,
+      "last_request_id": 145281,
+      "last_finalized_request_id": 144182,
+      "locked_ether_wei": "33039968283960976415805",
+      "locked_ether_eth": 33039.968284,
+      "buffered_eth_coverage_ratio": 5.8e-05
+    },
+    "staking_router": {
+      "address": "0xFDDf38947aFB03C621C71b06C9C70bce73f12999",
+      "modules_count": 5,
+      "total_fee_e4": 999,
+      "total_fee_pct": 9.99,
+      "total_active_validators": 138664,
+      "total_deposited_validators": 504935,
+      "total_exited_validators": 366271,
+      "total_depositable_validators": 15996,
+      "modules": [
+        {
+          "id": 1,
+          "name": "curated-onchain-v1",
+          "address": "0x55032650b14df07b85bf18a3a3ec8e0af2e028d5",
+          "status": 0,
+          "status_label": "Active",
+          "staking_module_fee_bp": 350,
+          "treasury_fee_bp": 650,
+          "stake_share_limit_bp": 0,
+          "priority_exit_share_threshold_bp": 0,
+          "deposited_validators": 459720,
+          "exited_validators": 355031,
+          "active_validators": 104689,
+          "depositable_validators": 15917,
+          "active_share_pct": 75.4983
+        },
+        {
+          "id": 2,
+          "name": "SimpleDVT",
+          "address": "0xae7b191a31f627b4eb1d4dac64eab9976995b433",
+          "status": 0,
+          "status_label": "Active",
+          "staking_module_fee_bp": 800,
+          "treasury_fee_bp": 200,
+          "stake_share_limit_bp": 430,
+          "priority_exit_share_threshold_bp": 478,
+          "deposited_validators": 12079,
+          "exited_validators": 7079,
+          "active_validators": 5000,
+          "depositable_validators": 0,
+          "active_share_pct": 3.6058
+        },
+        {
+          "id": 3,
+          "name": "Community Staking",
+          "address": "0xda7de2ecddfccc6c3af10108db212acbbf9ea83f",
+          "status": 0,
+          "status_label": "Active",
+          "staking_module_fee_bp": 600,
+          "treasury_fee_bp": 400,
+          "stake_share_limit_bp": 900,
+          "priority_exit_share_threshold_bp": 1080,
+          "deposited_validators": 27828,
+          "exited_validators": 3888,
+          "active_validators": 23940,
+          "depositable_validators": 13,
+          "active_share_pct": 17.2648
+        },
+        {
+          "id": 4,
+          "name": "curated-onchain-v2",
+          "address": "0xda5f930ce326eb5205085d66c72a4e79d60cb8c1",
+          "status": 0,
+          "status_label": "Active",
+          "staking_module_fee_bp": 400,
+          "treasury_fee_bp": 600,
+          "stake_share_limit_bp": 10000,
+          "priority_exit_share_threshold_bp": 10000,
+          "deposited_validators": 5271,
+          "exited_validators": 273,
+          "active_validators": 4998,
+          "depositable_validators": 66,
+          "active_share_pct": 3.6044
+        },
+        {
+          "id": 5,
+          "name": "Community Staking 0x02",
+          "address": "0x792cd25e4ae3578375031fb55e048e163a804f7b",
+          "status": 0,
+          "status_label": "Active",
+          "staking_module_fee_bp": 200,
+          "treasury_fee_bp": 800,
+          "stake_share_limit_bp": 50,
+          "priority_exit_share_threshold_bp": 240,
+          "deposited_validators": 37,
+          "exited_validators": 0,
+          "active_validators": 37,
+          "depositable_validators": 0,
+          "active_share_pct": 0.0267
+        }
+      ]
+    },
+    "stvaults": {
+      "available": true,
+      "external_shares_wei": "4517997488231829878661",
+      "external_shares": 4517.997488,
+      "external_ether_wei": "5661314827928265629308",
+      "external_ether_eth": 5661.314828,
+      "external_ratio_bp": 5.8891,
+      "max_external_ratio_bp": 3000,
+      "external_cap_utilization_pct": 0.1963,
+      "vaulthub_address": "0x1d201be093d847f6446530efb0e8fb426d176709",
+      "lazy_oracle_address": "0x5db427080200c235f2ae8cd17a7be87921f7ad6c",
+      "vaults_count": 24,
+      "vaulthub_is_paused": false,
+      "bad_debt_to_internalize_wei": "0",
+      "bad_debt_to_internalize_eth": 0.0,
+      "vaulthub_lido_address": "0xae7ab96520de3a18e5e111b5eaab095312d7fe84",
+      "max_relative_share_limit_bp": 1000
+    },
+    "contract_wiring": {
+      "steth_locator_address": "0xc1d0b3de6792bf6b4b37eccdcc24e45978cfd2eb",
+      "wsteth_steth_address": "0xae7ab96520de3a18e5e111b5eaab095312d7fe84",
+      "locator_staking_router": "0xfddf38947afb03c621c71b06c9c70bce73f12999",
+      "locator_withdrawal_queue": "0x889edc2edab5f40e902b864ad4d7ade8e412f9b1",
+      "locator_accounting_oracle": "0x852ded011285fe67063a08005c71a85690503cee",
+      "locator_vaulthub": "0x1d201be093d847f6446530efb0e8fb426d176709",
+      "locator_lazy_oracle": "0x5db427080200c235f2ae8cd17a7be87921f7ad6c"
+    },
+    "rpc_cross_check": {
+      "performed": true,
+      "agreed": true,
+      "block_number": 26714940,
+      "primary_rpc": "https://ethereum-rpc.publicnode.com",
+      "secondary_rpc": "https://eth.drpc.org",
+      "checked_fields": [
+        "steth_total_pooled_ether_wei",
+        "steth_total_shares_wei",
+        "wq_is_bunker_mode_active",
+        "wq_unfinalized_steth_wei",
+        "wsteth_steth_per_token_wei"
+      ],
+      "discrepancies": []
+    },
+    "invariants": {
+      "all_passed": true,
+      "passed_count": 8,
+      "total_count": 8,
+      "checks": [
+        {
+          "name": "steth_supply_equals_pooled_eth",
+          "passed": true,
+          "expected": "9613266861053000271350035",
+          "actual": "9613266861053000271350035",
+          "detail": "totalSupply - getTotalPooledEther = 0 wei"
+        },
+        {
+          "name": "wsteth_rate_matches_share_ratio",
+          "passed": true,
+          "expected": "1253058427472452203",
+          "actual": "1253058427472452203",
+          "detail": "|wstETH.stEthPerToken() - floor(totalPooled*1e18/totalShares)| = 0 wei; |wstETH.stEthPerToken() - stETH.getPooledEthByShares(1e18)| = 0 wei"
+        },
+        {
+          "name": "wsteth_points_to_canonical_steth",
+          "passed": true,
+          "expected": "0xae7ab96520de3a18e5e111b5eaab095312d7fe84",
+          "actual": "0xae7ab96520de3a18e5e111b5eaab095312d7fe84",
+          "detail": "wstETH.stETH() matches canonical Ethereum Mainnet stETH proxy"
+        },
+        {
+          "name": "locator_wiring_matches_canonical",
+          "passed": true,
+          "expected": "SR=0xfddf38947afb03c621c71b06c9c70bce73f12999, WQ=0x889edc2edab5f40e902b864ad4d7ade8e412f9b1",
+          "actual": "locator=0xc1d0b3de6792bf6b4b37eccdcc24e45978cfd2eb, SR=0xfddf38947afb03c621c71b06c9c70bce73f12999, WQ=0x889edc2edab5f40e902b864ad4d7ade8e412f9b1",
+          "detail": "LidoLocator resolves canonical StakingRouter and WithdrawalQueueERC721"
+        },
+        {
+          "name": "wq_request_counter_consistent",
+          "passed": true,
+          "expected": "1099",
+          "actual": "1099",
+          "detail": "getLastRequestId() - getLastFinalizedRequestId() == unfinalizedRequestNumber()"
+        },
+        {
+          "name": "stvaults_external_ratio_within_cap",
+          "passed": true,
+          "expected": "<= 3000 bp",
+          "actual": "5 bp",
+          "detail": "Lido V3 stVaults external shares ratio vs getMaxExternalRatioBP()"
+        },
+        {
+          "name": "vaulthub_points_to_canonical_steth",
+          "passed": true,
+          "expected": "0xae7ab96520de3a18e5e111b5eaab095312d7fe84",
+          "actual": "0xae7ab96520de3a18e5e111b5eaab095312d7fe84",
+          "detail": "VaultHub.LIDO() points to canonical stETH contract"
+        },
+        {
+          "name": "vaulthub_zero_bad_debt",
+          "passed": true,
+          "expected": "0 wei",
+          "actual": "0 wei",
+          "detail": "VaultHub.badDebtToInternalize() == 0"
+        }
+      ]
+    },
+    "risk_summary": {
+      "status": "OK",
+      "exit_code": 0,
+      "alert_count": 0,
+      "critical_count": 0,
+      "warn_count": 0,
+      "alerts": []
+    }
+  }
+}
