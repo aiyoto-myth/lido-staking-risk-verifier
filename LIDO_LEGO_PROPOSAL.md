@@ -1,8 +1,8 @@
 # Ready-to-Post `research.lido.fi` LEGO Grant Proposal
 
-> **Before Posting Checklist (Human Action Required — ~5 minutes):**
-> 1. Push the `lido_lego_monitor/` repository to a public GitHub repo (MIT license) and replace `[YOUR_GITHUB_REPO_URL]` below.
-> 2. Replace `[YOUR_HANDLE]` and `[YOUR_ETH_MAINNET_ADDRESS]` with your preferred pseudonymous/public handle and Ethereum Mainnet USDC payout address.
+> **Before Posting Checklist (Human Action Required — ~3 minutes):**
+> 1. Public MIT repository is ALREADY live at `https://github.com/aiyoto-myth/lido-staking-risk-verifier`.
+> 2. Replace `[YOUR_ETH_MAINNET_ADDRESS]` below with your Ethereum Mainnet USDC/DAI payout address (and adjust handle if desired).
 > 3. Send the 5-line pitch in `TELEGRAM_INTRO.md` to a LEGO Council member first (per `https://www.lido.fi/lego` Step 01), then post this proposal to `https://research.lido.fi/` under **Community Grants / Initiatives** (Category 13).
 
 ---
@@ -20,8 +20,8 @@
 
 ## 2. Author(s)
 
-- **Builder:** `[YOUR_HANDLE]` (independent open-source Ethereum infrastructure & smart-contract risk tooling developer)
-- **Repository (MIT):** `[YOUR_GITHUB_REPO_URL]` *(v0.1 already built, live-verified on Mainnet block `#26714940`, 20/20 zero-mock tests passing)*
+- **Builder:** `aiyoto-myth` (independent open-source Ethereum infrastructure & smart-contract risk tooling developer)
+- **Repository (MIT):** `https://github.com/aiyoto-myth/lido-staking-risk-verifier` *(v0.1 already built, live-verified on Mainnet block `#26714940`, 20/20 zero-mock tests passing)*
 - **Payout Address (Ethereum Mainnet USDC/DAI):** `[YOUR_ETH_MAINNET_ADDRESS]`
 
 ## 3. Purpose & Summary

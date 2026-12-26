@@ -11,7 +11,7 @@ Hi [Name] — independent ETH/DeFi tooling builder here pitching a ready-to-veri
 It's a zero-dependency, 100% read-only Python 3.12 CLI that queries live Ethereum Mainnet Lido contracts (stETH, wstETH, WithdrawalQueue, all 5 StakingRouter modules, and Lido V3 VaultHub/stVaults) via atomic Multicall3 with zero API keys and zero private keys.
 Already live-verified at Mainnet block #26714940: 8/8 exact-integer invariants passing, live on-chain 24h/7d archive APR, dual-RPC pinned-block cross-check (addressing Dec 2026 forum feedback), JSON/Prometheus/Alert outputs, and 20/20 zero-mock tests green.
 Ask: $1,000 USDC Sandgrain retroactive grant (1 approver, v0.1 already shipped + 90d maintenance) OR $8,000 USDC Pebble ($0 upfront, expanding into full per-vault V3 stVaults health scanning & Grafana/PyPI release over 4 weeks).
-Happy to share the repo link and post the full 4-field proposal on research.lido.fi — would Sandgrain or Pebble be the better fit?
+Happy to post the full 4-field proposal on research.lido.fi — repo is already live at https://github.com/aiyoto-myth/lido-staking-risk-verifier. Would Sandgrain or Pebble be the better fit?
 ```
 
 ---
